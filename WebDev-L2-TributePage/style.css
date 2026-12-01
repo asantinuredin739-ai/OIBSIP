@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.8;
+  color: #2d2a32;
+  background: #ffffff;
+}
+
+h1,
+h2,
+blockquote {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* ---------- Title ---------- */
+.title-section {
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #3b1d6e, #7c3aed 60%, #db2777);
+}
+
+.title-section h1 {
+  font-size: 3.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.tagline {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #fde68a;
+}
+
+/* ---------- Image ---------- */
+.image-section {
+  padding: 3rem 1.5rem 1rem;
+  text-align: center;
+  background: #faf5ff;
+}
+
+.image-section img {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 340px;
+  border-radius: 14px;
+  border: 6px solid #ffffff;
+  box-shadow: 0 10px 30px rgba(59, 29, 110, 0.35);
+}
+
+.caption {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* ---------- Biography ---------- */
+.bio {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem;
+}
+
+.bio h2,
+.timeline-section h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #4c1d95;
+  margin-bottom: 1.5rem;
+}
+
+.bio p {
+  margin-bottom: 1.2rem;
+  font-size: 1.08rem;
+}
+
+/* ---------- Timeline ---------- */
+.timeline-section {
+  padding: 3.5rem 1.5rem;
+  background: #ede9fe;
+}
+
+.timeline {
+  list-style: none;
+  max-width: 650px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.timeline li {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1rem 1.2rem;
+  background: #ffffff;
+  border-left: 6px solid #db2777;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(76, 29, 149, 0.15);
+}
+
+.year {
+  flex-shrink: 0;
+  min-width: 70px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #7c3aed;
+}
+
+.timeline p {
+  margin: 0;
+}
+
+/* ---------- Quote ---------- */
+.quote-section {
+  padding: 4rem 1.5rem;
+  background: #1e1b4b;
+}
+
+blockquote {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem 1rem 1rem 2rem;
+  font-size: 1.5rem;
+  font-style: italic;
+  text-align: center;
+  color: #ffffff;
+  border-left: 6px solid #fbbf24;
+}
+
+cite {
+  display: block;
+  margin-top: 1rem;
+  font-size: 1rem;
+  font-style: normal;
+  color: #fbbf24;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: #ffffff;
+  background: #111827;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .title-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .tagline {
+    font-size: 1.05rem;
+  }
+
+  .timeline li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+  }
+
+  blockquote {
+    font-size: 1.2rem;
+  }
+}
