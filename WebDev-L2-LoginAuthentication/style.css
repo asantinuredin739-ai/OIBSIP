@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed 50%, #ec4899);
+  color: #1f2937;
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem 1.6rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  text-align: center;
+  color: #4f46e5;
+  margin-bottom: 1.4rem;
+}
+
+label {
+  display: block;
+  margin: 1rem 0 0.3rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border: 2px solid #ddd6fe;
+  border-radius: 8px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+
+small {
+  display: block;
+  margin-top: 0.3rem;
+  color: #6b7280;
+}
+
+button {
+  width: 100%;
+  margin-top: 1.4rem;
+  padding: 0.85rem;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4f46e5, #ec4899);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.error,
+.success {
+  margin-top: 1rem;
+  padding: 0.7rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.error {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.success {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.switch {
+  margin-top: 1.2rem;
+  text-align: center;
+}
+
+.switch a {
+  color: #7c3aed;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  text-decoration: underline;
+}
+
+.welcome {
+  margin-bottom: 0.8rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+#dashboard p {
+  margin-bottom: 0.6rem;
+}
